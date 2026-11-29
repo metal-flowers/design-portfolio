@@ -775,6 +775,10 @@ h6 {
 
 figcaption {
   margin: -2% 0 3% 0;
+  font-family: var(--primary-body-font), Helvetica, Arial, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.8rem;
+  text-align: center;
 }
 
 
